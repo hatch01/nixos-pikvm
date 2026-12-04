@@ -32,13 +32,13 @@
 }:
 python314.pkgs.buildPythonApplication rec {
   pname = "kvmd";
-  version = "4.240";
+  version = "4.242";
 
   src = fetchFromGitHub {
     owner = "pikvm";
     repo = "kvmd";
     tag = "v${version}";
-    sha256 = "sha256-fRI2o6REeOkaNe/jbJmpawt1j+I7dbP+EeomewKdeyo=";
+    sha256 = "sha256-PIzpewX6X7kSDPjnHRFfvUikjixhWDOyvX4so4TvrbY=";
   };
   pyproject = true;
   build-system = with python314.pkgs; [ setuptools ];
